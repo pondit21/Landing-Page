@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="description" content="This is a Landing Page">
+     <meta name="keywords" content="html,tailwind css,JavaScript">
+     <meta name="author" content="Landing Page">
+     <link rel="stylesheet" href="./output.css">
+     <title>Landing Page</title>
+     <script>
+          tailwind.config ={darkMode:'class'}
+     </script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-500 transition-all duration-500 overflow-x-hidden">
+    <!-- HEADER / NAVBER --> 
+     <header class="fixed w-full z-50 bg-white dark:bg-gray-800 shadow">
+          <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-4">
+               <h1 class="text-2xl font-bold text-blue-600">Landing</h1>
+               <nav class="hidden md:flex space-x-6 font-medium">
+                    <a href="#Home">Home</a>
+                    <a href="#About">About</a>
+                    <a href="#Features">Features</a> 
+                    <a href="#Pricing">Pricing</a>
+                    <a href="#Reviews">Reviews</a>
+                    <a href="#Contact" class="bg-blue-600 text-white px-4 py-2 rounded">Contact</a>
+               </nav>
+               <div class="flex gap-3 md:hidden">
+                    <button onclick="toggleDark()">🌙</button>
+                    <button onclick="toggleMenu()">☰</button>
+               </div>
+          </div>
+
+          <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 bg-white dark:bg-gray-800">
+               <a href="#Home" class="block">Home</a>
+               <a href="#About" class="block">About</a>
+               <a href="#Features" class="block">Features</a>
+               <a href="#Pricing" class="block">Pricing</a>
+               <a href="#Reviews" class="block">Reviews</a>
+               <a href="#Contact" class="block bg-blue-600 text-white px-4 py-2 rounded">Contact</a>
+          </div>
+     </header>
+     <!-- Hero -->
+      <section id="Home" class="pt-28 bg-gradient-to-r form-blue-600 to-indigo-600 text-white">
+          <div class="max-w-7xl mx-auto px-4 py-24 flex justify-between items-center ">
+               <div class="animate-pulse">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">High Conversion Landing Page</h2>
+                    <p class="mb-6 text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, minus!</p>
+               
+                    <div class="flex gap-4">
+                         <a href="#Pricing" class="bg-white text-blue-600 px-6 py-3 roundede font-semibold">View Pricing</a>
+                         <a href="#Contact" class="border px-6 py-3 rounded">Get Demo</a>
+                    </div>
+               </div>
+               <img src="https://tse4.mm.bing.net/th/id/OIP.KKj7Q5rvAJL0IW2wEmCeugHaHa?pid=Api&P=0&h=220" alt="" class="rounded-xl shadow-xl items-center">
+          </div>
+      </section>
+       
+      <!-- about -->
+       <section id="About" class="py-20 text-center">
+          <h3 class="text-4xl font-bold mb-4 ">About Business</h3>
+          <p class="max-w-3xl mx-auto  text-gray-600  items-center">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+       </section>
+
+       <!-- Features -->
+        <section id="Features" class="py-20 bg-gray-100 dark:bg-gray-300">
+          <div class="max-w-7xl mx-auto px-4">
+               <h3 class="text-3xl font-bold text-center mb-12">All Features</h3>
+               <div class="grid md:grid-cols-4 gap-6">
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Mobile Friendly</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Fast Loading</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Dark Mode</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">SEO Ready</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Animation</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Animation</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Animation</div>
+               <div class="bg-white p-6 rounded shadow hover:scale-105 transition font-medium ">Animation</div>
+               </div>
+          </div>
+        </section>
+      <!-- Pricing -->
+      <section id="Pricing" class="py-20">
+          <h3 class="text-3xl font-bold text-center mb-12 items-center">Pricing (BD Market)</h3>
+          <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
+               <div class="border border-gray-800 p-6 rounded-xl shadow ">
+                    <h4 class="text-2xl font-bold text-black">Basic-5,000$</h4>
+                    <ul class="mt-4 space-y-2 text-sm">
+                         <li>Page Landing</li><li>Mobile Friendly</li><li>Contact Form</li><li>Revision</li>
+                    </ul>
+               </div>
+               <div class="border border-gray-800 p-6 rounded-xl shadow ">
+                    <h4 class="text-2xl font-bold text-black">Basic-5,000$</h4>
+                    <ul class="mt-4 space-y-2 text-sm">
+                         <li>Page Landing</li><li>Mobile Friendly</li><li>Contact Form</li><li>Revision</li>
+                    </ul>
+               </div>
+               <div class="border border-gray-800 p-6 rounded-xl shadow ">
+                    <h4 class="text-2xl font-bold text-black">Basic-5,000$</h4>
+                    <ul class="mt-4 space-y-2 text-sm">
+                         <li>Page Landing</li><li>Mobile Friendly</li><li>Contact Form</li><li>Revision</li>
+                    </ul>
+               </div>
+          </div>
+      </section> 
+      <!-- testimonial -->
+       <section id="Reviews" class="py-20 bg-gray-100 text-center ">
+          <h3 class="text-4xl font-bold text-black py-6">Client Reviews</h3>
+          <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-6 px-4">
+               <div class="shadow p-6 bg-white text-2xl rounded">⭐⭐⭐⭐⭐ Excellent Service</div>
+               <div class="shadow p-6 bg-white text-2xl rounded">⭐⭐⭐⭐⭐ High Conversion</div>
+          </div>
+       </section>
+
+       <!-- Login -->
+        <section class="py-20">
+          <div class="max-w-md mx-auto rounded shadow p-8  bg-white  ">
+             <h3 class="text-2xl text-center mb-4 font-bold text-gray-950">Login / Register</h3> 
+             <input type="email" class="w-full  p-3 mb-3 border rounded" placeholder="Email"> 
+             <input type="password" class="w-full  p-3 mb-3 border rounded" placeholder="Password">
+             <button class="w-full text-2xl bg-blue-600 text-white py-3 rounded ">Submit</button>
+          </div>
+        </section>
+
+        <!-- Contact -->
+         <section id="Contact" class="py-20">
+          <div class="max-w-4xl mx-auto px-4">
+               <h3 class="text-4xl font-bold text-center mb-8">Contact & Lead Form</h3>
+               <form  action="#" method="post" class="bg-white p-8 rounded shadow space-y-4">
+                    <label for="name" class="text-2xl font-bold  ">Name :</label>
+                    <input name="name" id="name" type="text" class="w-full p-3 border rounded text-2xl " placeholder="Name" required>
+
+                    <label for="email" class="text-2xl font-bold">E-mail :</label>
+                    <input id="email" type="email" class="w-full p-3 border rounded text-2xl " placeholder="E-mail" required>
+
+                      <label for="password" class="text-2xl font-bold">Password :</label>
+                    <input id="password" type="password" class="w-full p-3 border rounded text-2xl" placeholder="Password" required>
+
+                        <label for="number" class="text-2xl font-bold">Phone :</label>
+                    <input id="number" type="number" class="w-full p-3 border rounded text-2xl" placeholder="Phone" required>
+                   
+                    <label for="massage" class="text-2xl font-bold py-2">Message :</label>
+                    <textarea name="Message" id="massage" class="w-full border rounded text-2xl p-3" placeholder="Message"></textarea>
+
+                      <button class="w-full text-2xl bg-blue-600 text-white py-3 rounded ">Submit</button>
+               </form>
+          </div>
+         </section>
+
+       <!-- footer -->
+        <section>
+           <a href="https://wa.me/8801000000000" class="fixed bottom-20 right-4 bg-green-500 text-white px-4 py-3 rounded-full">WhatsApp</a>
+           <a href="tel:+8801000000000" class="fixed bottom-4 right-4 bg-blue-600 text-white px-4 py-3 rounded-full">Call</a>
+        </section>
+        <footer class="bg-gray-900 text-gray-300 text-center py-6 ">@ 2026 ProLanding</footer>
+
+     <script src="index.js"></script>
+</body>
+</html>
